@@ -1,11 +1,5 @@
 # 🤖 Adaptive Control of Autonomous Differential-Drive Vehicle
 
-> **NLACD – Nonlinear and Adaptive Control Design | Project 2**  
-> The LNM Institute of Information Technology, Jaipur — 2025–26  
-> **Course Instructor:** Dr. Bharat Verma  
-> **Authors:** Shiviansh Yadav (23UEC623) · Utkarsh Kumar (23UEC637)
-
----
 
 ## 📋 Overview
 
