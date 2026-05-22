@@ -264,7 +264,7 @@ Target Ang:26.3 | Cur Ang:25.1 | Center Dist:12.4/87.6 | ISE_h:0.23 ISE_d:1.45 |
 
 **Run to coordinate (1, 2) — MRAC Controller**
 
-media/run_1_2.mp4
+[▶ Watch Demo Video](media/run_1_2.mp4)
 
 > *The robot autonomously navigates a curved arc trajectory to grid coordinate (1, 2). Watch how the MRAC heading and distance loops adapt smoothly in real time.*
 
@@ -272,7 +272,7 @@ media/run_1_2.mp4
 
 **Run to coordinate (2, 2) — MRAC Controller**
 
-media/run_2_2.mp4
+[▶ Watch Demo Video](media/run_2_2.mp4)
 
 > *A longer arc sweep to (2, 2). The disturbance basis weights (bias, viscous, Coulomb) converge to non-zero values confirming structured disturbance cancellation.*
 
